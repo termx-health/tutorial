@@ -11,6 +11,8 @@ source:
 
 # FHIR terminology server for expanding {{csc:}}/{{vsc:}} at build time.
 tx-server: https://dev.termx.org/api/fhir
+plugins:
+  terminology: true      # concept tables come from this plugin since mdbook v1.16.0
 
 # API reference. Both documents are public — no authentication is configured, so
 # the try-it console sends unauthenticated requests (protected TermX endpoints
