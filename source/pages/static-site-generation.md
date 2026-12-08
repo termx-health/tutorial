@@ -30,6 +30,8 @@ source:
 
 # FHIR terminology server for expanding {{csc:}}/{{vsc:}} at build time.
 tx-server: https://dev.termx.org/api/fhir
+plugins:
+  terminology: true      # turns the concept tables on
 
 theme:
   skin: helex
